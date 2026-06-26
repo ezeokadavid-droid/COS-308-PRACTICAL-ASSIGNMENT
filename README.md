@@ -1,2 +1,5 @@
 # COS-308-PRACTICAL-ASSIGNMENT
 COS308 PRACTICAL ASSIGNMENT
+ezeoka chimezie david
+2023914022
+information technology
